@@ -1,3 +1,4 @@
+# Роман Ковальчук Вариант 5
 import random
 
 rows = random.randint(4, 8)
@@ -14,4 +15,5 @@ for row in matrix:
 
 # Сумма отрицательных элементов
 neg_sum = sum(elem for row in matrix for elem in row if elem < 0)
+
 print(f"\nСумма отрицательных: {neg_sum}")
